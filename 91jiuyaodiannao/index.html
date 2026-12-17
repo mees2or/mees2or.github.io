@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91九幺电脑版免费版下载官方_电脑端安装指南_官方下载入口</title>
+<meta name="description" content="91九幺电脑版免费版下载官方入口，提供电脑端安装包选择、系统要求、安装步骤与常见问题解答，帮助用户快速完成下载与配置。">
+<meta name="keywords" content="91九幺电脑版,免费版下载,官方下载入口,电脑端安装,九幺电脑版">
+<link rel="canonical" href="https://www.jiuyi-pc.example/">
+<meta property="og:title" content="91九幺电脑版免费版下载官方_电脑端安装指南_官方下载入口">
+<meta property="og:description" content="91九幺电脑版免费版下载官方入口，电脑端安装包、系统要求与安装步骤一站了解。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1550b3;
+  --brand-soft:#e8f0ff;
+  --accent:#0fa37f;
+  --ink:#1b2230;
+  --ink-2:#4a5568;
+  --ink-3:#7a8699;
+  --line:#e2e8f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,34,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+
+/* header */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.2px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:-.5px;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;line-height:1;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft);}
+.header-cta{
+  background:var(--brand);color:#fff;border-radius:10px;padding:.55rem 1rem;font-size:.9rem;font-weight:700;
+  border:1px solid var(--brand);transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(31,111,235,.18),transparent 70%),
+    radial-gradient(800px 420px at 5% 110%,rgba(15,163,127,.16),transparent 70%),
+    linear-gradient(180deg,#ffffff 0%,#f2f6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:-.5px;}
+h1 span{color:var(--brand);}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:36rem;margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0;}
+.hero-badges li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:.9rem;position:relative;
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-visual .caption{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.8rem;color:var(--ink-3);padding:.6rem .4rem .1rem;
+}
+
+/* section base */
+.section{padding:3.2rem 0;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 .4rem;}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin:.1rem 0 .6rem;}
+h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.45;}
+p{margin:0 0 .9rem;color:var(--ink-2);}
+.section-head p{margin-bottom:0;}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe0fb;}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.85rem;font-size:1rem;
+}
+.card p:last-child{margin-bottom:0;}
+.card .meta{font-size:.8rem;color:var(--ink-3);}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.88rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.4rem .7rem;}
+.search-box input{border:none;outline:none;font-size:.9rem;padding:.25rem 0;min-width:180px;color:var(--ink);background:transparent;}
+.search-box .hint{font-size:.76rem;color:var(--ink-3);white-space:nowrap;}
+.dl-card{display:flex;flex-direction:column;gap:.55rem;}
+.dl-card .ver{
+  display:inline-block;font-size:.76rem;font-weight:800;color:var(--accent);
+  background:rgba(15,163,127,.1);border-radius:6px;padding:.15rem .5rem;width:fit-content;
+}
+.dl-card .os{font-size:.84rem;color:var(--ink-3);margin:0;}
+.dl-card .size{font-size:.84rem;color:var(--ink-2);margin:0;}
+.dl-card .row{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .8rem;
+  font-size:.84rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fff1f1;border-color:#ffb3b3;color:#c62828;}
+.mini-btn.saved{background:var(--brand-soft);border-color:#bcd4fb;color:var(--brand-dark);}
+.empty{color:var(--ink-3);font-size:.92rem;padding:1.2rem 0;display:none;}
+.empty.show{display:block;}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;text-align:center;
+}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-3);}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.85rem;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+td{color:var(--ink-2);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .22s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.92rem;}
+
+/* article blocks */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.note{
+  background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;
+  padding:1rem 1.15rem;font-size:.92rem;color:var(--brand-dark);
+}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-2);
+}
+.timeline li::before{
+  content:"";position:absolute;left:.25rem;top:.55rem;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(15,163,127,.16);
+}
+.timeline li b{color:var(--ink);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1f6feb,#12549f 60%,#0fa37f 130%);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:rgba(255,255,255,.88);margin-bottom:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#eaf1ff;}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{border-color:#fff;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;}
+
+/* footer */
+.footer{background:#16202f;color:#c4cfdf;padding:2.8rem 0 1.6rem;margin-top:0;}
+.footer a{color:#c4cfdf;}
+.footer a:hover{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem;}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem;}
+.footer p{color:#98a6bb;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b98ad;
+}
+
+/* floating utility */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1b2230;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:.26s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,36,.55);display:none;place-items:center;padding:1.2rem;z-index:95;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.7rem;}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical;
+}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .two-col{grid-template-columns:1fr;gap:1.4rem;}
+  .cta-band{grid-template-columns:1fr;padding:1.9rem;}
+  .cta-actions{justify-content:flex-start;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.15rem 1rem;
+    display:none;box-shadow:0 12px 26px rgba(27,34,48,.1);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;font-size:.95rem;}
+  .header-cta{display:none;}
+  .grid-3,.grid-4,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .section{padding:2.4rem 0;}
+  .filter-bar{align-items:stretch;flex-direction:column;}
+  .search-box input{min-width:0;width:100%;}
+  .search-box{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .hero-actions .btn{width:100%;}
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91九幺电脑版首页">
+      <span class="mark">91</span>
+      <span>91九幺电脑版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#download" class="active">下载中心</a></li>
+        <li><a href="#features">功能特性</a></li>
+        <li><a href="#guide">安装指南</a></li>
+        <li><a href="#specs">系统要求</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">版本资讯</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#download">获取免费版</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>官方下载通道 · 免费使用</span>
+        <h1>91九幺电脑版免费版下载<span>官方</span>入口</h1>
+        <p class="lead">面向 Windows 与 macOS 桌面端用户，提供 91九幺电脑版免费版下载官方的完整指引：从版本选择、系统依赖检查到首次启动配置，全流程一次说清。页面内所有安装包均标注适用系统与版本号，帮助你在几分钟内完成电脑端部署。</p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">查看下载列表 ↓</a>
+          <a href="#guide" class="btn btn-ghost">阅读安装步骤</a>
+        </div>
+        <ul class="hero-badges">
+          <li>Windows 10/11 兼容</li>
+          <li>macOS 12 及以上</li>
+          <li>安装包体积轻量</li>
+          <li>支持离线配置文档</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/jiuyi-desktop/960/600" alt="91九幺电脑版免费版下载官方桌面端界面预览图" loading="lazy" width="960" height="600">
+        <div class="caption">
+          <span>91九幺电脑版 · 桌面端界面预览</span>
+          <span>版本 v5.3.1</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Download Center</p>
+        <h2>91九幺电脑版免费版下载列表</h2>
+        <p>选择与你设备匹配的安装包，点击“复制链接”即可获取该版本的下载地址。列表支持按系统筛选与关键词搜索，若输入内容与当前版本不匹配，会给出明确提示。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chipGroup" role="group" aria-label="按操作系统筛选">
+          <button class="chip is-active" data-filter="all">全部版本</button>
+          <button class="chip" data-filter="windows">Windows</button>
+          <button class="chip" data-filter="mac">macOS</button>
+          <button class="chip" data-filter="linux">Linux</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索版本号或系统名称…" aria-label="搜索下载版本">
+          <span class="hint" id="searchHint">共 6 个版本</span>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="dlGrid">
+        <article class="card dl-card" data-os="windows" data-key="windows 5.3.1 64位 标准版">
+          <span class="ver">v5.3.1 稳定版</span>
+          <h3>91九幺电脑版 Windows 64 位</h3>
+          <p class="os">适用系统：Windows 10 / 11（x64）</p>
+          <p class="size">安装包大小：86.4 MB</p>
+          <p>标准桌面端版本，包含全部基础功能模块，适配主流办公与家用显卡驱动环境，安装后可直接登录使用。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="w531">♡ 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" data-id="w531">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/windows/5.3.1/x64">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dl-card" data-os="windows" data-key="windows 5.3.1 32位 精简版">
+          <span class="ver">v5.3.1 精简版</span>
+          <h3>91九幺电脑版 Windows 32 位</h3>
+          <p class="os">适用系统：Windows 7 / 8.1 / 10（x86）</p>
+          <p class="size">安装包大小：68.9 MB</p>
+          <p>针对老旧设备与低内存环境优化的精简版本，启动更快，占用资源更少，界面布局与标准版保持一致。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="w53132">♡ 点赞 <span class="like-num">76</span></button>
+            <button class="mini-btn save-btn" data-id="w53132">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/windows/5.3.1/x86">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dl-card" data-os="windows" data-key="windows 便携版 免安装">
+          <span class="ver">v5.2.4 便携版</span>
+          <h3>91九幺电脑版 Windows 便携版</h3>
+          <p class="os">适用系统：Windows 10 / 11（x64）</p>
+          <p class="size">安装包大小：92.1 MB</p>
+          <p>绿色免安装形式，解压后可放入 U 盘随身携带，配置与缓存数据默认保存在同级目录，适合多设备切换。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="wport">♡ 点赞 <span class="like-num">54</span></button>
+            <button class="mini-btn save-btn" data-id="wport">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/windows/5.2.4/portable">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dl-card" data-os="mac" data-key="macos apple silicon 5.3.1">
+          <span class="ver">v5.3.1 正式版</span>
+          <h3>91九幺电脑版 macOS（Apple 芯片）</h3>
+          <p class="os">适用系统：macOS 12 及以上 · M 系列</p>
+          <p class="size">安装包大小：104.7 MB</p>
+          <p>原生适配 Apple 芯片架构，支持深色模式跟随系统，窗口分屏与触控板手势操作均做了针对性优化。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="macarm">♡ 点赞 <span class="like-num">91</span></button>
+            <button class="mini-btn save-btn" data-id="macarm">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/mac/5.3.1/arm64">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dl-card" data-os="mac" data-key="macos intel 5.3.1">
+          <span class="ver">v5.3.1 正式版</span>
+          <h3>91九幺电脑版 macOS（Intel 芯片）</h3>
+          <p class="os">适用系统：macOS 11 及以上 · Intel</p>
+          <p class="size">安装包大小：98.2 MB</p>
+          <p>为 Intel 平台编译的通用版本，兼容性更稳妥，适合早期 MacBook 与台式一体机设备使用。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="macintel">♡ 点赞 <span class="like-num">63</span></button>
+            <button class="mini-btn save-btn" data-id="macintel">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/mac/5.3.1/x64">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dl-card" data-os="linux" data-key="linux deb rpm 5.2.9">
+          <span class="ver">v5.2.9 社区版</span>
+          <h3>91九幺电脑版 Linux（Deb / RPM）</h3>
+          <p class="os">适用系统：Ubuntu 20.04+ / Fedora 36+</p>
+          <p class="size">安装包大小：79.5 MB</p>
+          <p>提供 deb 与 rpm 两种包格式，附带命令行启动参数说明，方便开发者在桌面环境下快速部署与调试。</p>
+          <div class="row">
+            <button class="mini-btn like-btn" data-id="linux">♡ 点赞 <span class="like-num">37</span></button>
+            <button class="mini-btn save-btn" data-id="linux">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://dl.jiuyi-pc.example/linux/5.2.9/all">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的版本，请尝试更换关键词或切换系统分类。</p>
+
+      <div class="stats" style="margin-top:2rem;">
+        <div class="stat"><b>6</b><span>可选安装包</span></div>
+        <div class="stat"><b>3</b><span>支持操作系统</span></div>
+        <div class="stat"><b>v5.3.1</b><span>当前稳定版本</span></div>
+        <div class="stat"><b>4.8</b><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>91九幺电脑版免费版的核心功能</h2>
+        <p>电脑端版本在保留轻量特性的同时，补齐了桌面场景常用能力。以下模块是 91九幺电脑版免费版下载官方后即可直接体验的部分。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>桌面快捷启动</h3>
+          <p>安装完成后自动生成桌面与任务栏图标，支持登录后自启动开关，常用入口一键直达，减少重复操作步骤。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>多窗口并行</h3>
+          <p>允许同时打开多个独立窗口，窗口位置与大小会被记忆保存，下次启动即可恢复上一次的工作布局。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>本地缓存管理</h3>
+          <p>提供缓存目录自定义与一键清理功能，可按时间范围清除历史数据，避免长期使用后占用过多磁盘空间。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>低资源占用</h3>
+          <p>后台常驻内存控制在较低区间，空闲状态下不占用独立显卡资源，适合与办公软件同时运行。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>清晰排版显示</h3>
+          <p>针对桌面大屏重新调整了字号与间距，列表信息密度更合理，长时间浏览时眼睛负担明显下降。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>快捷键体系</h3>
+          <p>内置常用快捷键，例如快速搜索、刷新列表、切换窗口等，熟练后可以大幅提升电脑端操作效率。</p>
+        </article>
+        <article class="card">
+          <div class="ico">07</div>
+          <h3>版本自动校验</h3>
+          <p>启动时检查当前版本与官方最新版本的差异，仅在检测到重要更新时给出提示，不打断正常使用节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico">08</div>
+          <h3>离线配置文档</h3>
+          <p>安装包内附带纯文本配置说明，遇到网络受限环境时可对照文档完成基础设置，无需额外查找资料。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Installation Guide</p>
+        <h2>电脑端安装四步走</h2>
+        <p>从获取安装包到首次成功启动，整个流程通常在五分钟内完成。以下步骤以 Windows 版本为例，macOS 与 Linux 的差异会在步骤中单独说明。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择并下载安装包</h3>
+          <p>在下载列表中找到与系统匹配的版本，确认版本号与位数后再点击复制链接。macOS 用户请按芯片类型选择 Apple 芯片或 Intel 版本。</p>
+        </div>
+        <div class="step">
+          <h3>校验文件完整性</h3>
+          <p>下载完成后核对文件大小，与列表中标注的数值接近即可。若大小明显偏小，多因网络中断导致，建议重新下载一次。</p>
+        </div>
+        <div class="step">
+          <h3>执行安装程序</h3>
+          <p>双击安装包并按提示选择安装目录。Linux 用户可通过包管理器命令安装，安装完成后在应用列表中即可看到程序入口。</p>
+        </div>
+        <div class="step">
+          <h3>首次启动与配置</h3>
+          <p>首次启动会引导完成基础配置，包括缓存路径、开机自启与界面缩放比例。完成后即可进入 91九幺电脑版主界面。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.2rem;">
+        <div>
+          <h3>安装过程中的注意事项</h3>
+          <p>部分系统会弹出安全提示窗口，这属于桌面程序的常规行为，确认来源后允许运行即可继续安装。若安装目录位于受保护的系统盘根目录，可能提示权限不足，此时建议改用用户目录下的子文件夹作为安装路径。</p>
+          <p>对于长期未更新的系统环境，安装前建议先完成系统补丁更新，尤其是图形驱动相关组件。91九幺电脑版在启动阶段会读取系统字体与渲染配置，缺少基础组件时可能出现界面显示异常。</p>
+          <p>如果你此前安装过旧版本，直接覆盖安装通常可以保留原有配置；若需彻底重置，可先卸载旧版并手动清理残留配置目录，再执行全新安装。</p>
+          <div class="note">提示：下载列表中标注的版本号为公开发布的稳定版本，建议优先选择稳定版而非测试版，以获得更完整的文档支持。</div>
+        </div>
+        <div>
+          <h3>版本更新记录</h3>
+          <ul class="timeline">
+            <li><b>2026 年 11 月 · v5.3.1</b> 优化多窗口切换时的重绘逻辑，修复部分高分屏下界面缩放偏移的问题。</li>
+            <li><b>2026 年 10 月 · v5.3.0</b> 新增本地缓存清理面板，支持按时间范围筛选，改进快捷键响应速度。</li>
+            <li><b>2026 年 9 月 · v5.2.9</b> Linux 社区版发布，提供 deb 与 rpm 双格式安装包，补充命令行参数说明。</li>
+            <li><b>2026 年 8 月 · v5.2.4</b> 推出 Windows 便携版，配置与缓存数据默认跟随程序目录保存。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="specs">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">System Requirements</p>
+        <h2>系统要求与适配说明</h2>
+        <p>不同平台的硬件要求存在差异，下表整理了官方推荐的运行配置。配置低于推荐值时程序通常仍可启动，但流畅度会受到影响。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">91九幺电脑版各平台系统要求对照表</caption>
+          <thead>
+            <tr>
+              <th>平台</th>
+              <th>最低系统</th>
+              <th>推荐内存</th>
+              <th>磁盘空间</th>
+              <th>安装包格式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Windows 64 位</td>
+              <td>Windows 10 1903</td>
+              <td>8 GB</td>
+              <td>300 MB 可用</td>
+              <td>.exe</td>
+            </tr>
+            <tr>
+              <td>Windows 32 位</td>
+              <td>Windows 7 SP1</td>
+              <td>4 GB</td>
+              <td>200 MB 可用</td>
+              <td>.exe</td>
+            </tr>
+            <tr>
+              <td>macOS Apple 芯片</td>
+              <td>macOS 12.0</td>
+              <td>8 GB</td>
+              <td>350 MB 可用</td>
+              <td>.dmg</td>
+            </tr>
+            <tr>
+              <td>macOS Intel</td>
+              <td>macOS 11.0</td>
+              <td>8 GB</td>
+              <td>350 MB 可用</td>
+              <td>.dmg</td>
+            </tr>
+            <tr>
+              <td>Linux</td>
+              <td>Ubuntu 20.04</td>
+              <td>4 GB</td>
+              <td>250 MB 可用</td>
+              <td>.deb / .rpm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-3);">说明：上述配置为 91九幺电脑版官方公开的参考数值，实际占用会随打开窗口数量与缓存规模变化。</p>
+    </div>
+  </section>
+
+  <section class="section" id="usage">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Usage Tips</p>
+        <h2>提升电脑端使用体验的实用建议</h2>
+        <p>完成 91九幺电脑版免费版下载官方之后，合理的初始设置能让后续体验顺畅许多。以下建议来自桌面端的实际使用场景总结。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>合理设置缓存目录</h3>
+          <p>如果系统盘空间紧张，建议在首次配置阶段把缓存目录指向容量更大的数据盘。程序会记住该路径，后续清理缓存时也便于集中管理。</p>
+        </article>
+        <article class="card">
+          <h3>按屏幕尺寸调整缩放</h3>
+          <p>高分屏用户可在设置中提高界面缩放比例，让字号与图标更清晰。外接显示器与笔记本屏幕缩放不同时，可分别保存各自的显示方案。</p>
+        </article>
+        <article class="card">
+          <h3>关闭不必要的自启动</h3>
+          <p>若电脑配置较低，不建议开启开机自启动。改为手动启动可以让系统开机过程更轻快，需要使用时再打开程序即可。</p>
+        </article>
+        <article class="card">
+          <h3>善用快捷搜索</h3>
+          <p>电脑端支持在任意页面调用快捷搜索，输入名称即可定位条目。配合筛选标签使用，可以更快缩小查找范围，减少翻页次数。</p>
+        </article>
+        <article class="card">
+          <h3>定期检查版本更新</h3>
+          <p>每隔一段时间手动检查一次版本，可避免遗漏重要的兼容性修复。新版本通常在界面右下角的关于页面中给出升级提示。</p>
+        </article>
+        <article class="card">
+          <h3>保留离线说明文档</h3>
+          <p>安装包附带的说明文档建议保留一份副本，在更换设备或网络受限时，可以对照文档完成基础配置，不必重新检索信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问题解答</h2>
+        <p>围绕 91九幺电脑版免费版下载官方，用户咨询较多的问题整理如下，点击问题标题即可展开回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电脑版和网页版需要分别下载吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>两者相互独立。电脑端安装包提供桌面级窗口、快捷键与本地缓存等能力，网页直接访问即可使用基础功能，无需下载安装。若你希望获得更稳定的长期使用体验，建议选择与系统匹配的电脑版安装包。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装时提示权限不足怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>通常是安装目录位于系统保护的路径下。可以改用用户目录内的文件夹，例如文档目录下的自定义子目录，重新执行安装即可避免权限问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认下载的安装包是对应我的系统？<span class="plus">+</span></button>
+          <div class="faq-a"><p>下载列表中的每个条目都标注了适用系统与位数。Windows 32 位与 64 位不可混用，macOS 需按芯片类型选择，Linux 则按发行版选择 deb 或 rpm 格式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装完成后启动缓慢是什么原因？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常见原因是首次启动时需要建立本地索引与初始化缓存。在配置较新的设备上这一过程很快结束，之后再次启动通常会明显加快。若持续缓慢，可检查磁盘剩余空间是否充足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧版本可以直接覆盖升级吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。覆盖安装一般会保留原有配置与缓存。如果你希望回到初始状态，建议先卸载旧版并清理配置目录，再安装新版本，这样能避免历史配置带来的显示差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么列表中的版本号与上次看到的有所不同？<span class="plus">+</span></button>
+          <div class="faq-a"><p>页面会随稳定版本发布同步更新列表。不同平台的更新节奏可能存在先后差异，以你在下载列表中看到的版本号与发布日期为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Updates</p>
+        <h2>版本资讯与动态</h2>
+        <p>关于 91九幺电脑版免费版下载官方的最新消息、适配进展与使用提示，集中发布在这里。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <p class="meta">2026 年 11 月 28 日 · 版本发布</p>
+          <h3>v5.3.1 稳定版上线：高分屏缩放问题修复</h3>
+          <p>本次更新重点改善了多显示器环境下的界面缩放表现，修复了窗口在不同 DPI 屏幕间拖动时出现的偏移现象，同时把多窗口切换时的重绘耗时进一步压缩，长时间使用更为顺滑。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026 年 11 月 16 日 · 平台适配</p>
+          <h3>Apple 芯片版本完成新一轮兼容性验证</h3>
+          <p>macOS 端针对 M 系列芯片的版本通过了新一轮兼容性测试，深色模式跟随、窗口分屏与触控板手势的响应表现均有改善，推荐使用新机型用户更新到最新版本。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026 年 10 月 30 日 · 使用指南</p>
+          <h3>电脑端缓存管理功能说明补充</h3>
+          <p>新增的缓存清理面板支持按时间范围筛选历史数据，文档中补充了缓存目录迁移的操作说明，方便用户把缓存放到容量更大的磁盘分区。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026 年 10 月 12 日 · 社区反馈</p>
+          <h3>关于精简版启动速度的反馈汇总</h3>
+          <p>面向低配置设备的精简版本收到较多正面反馈，用户普遍反映在旧款笔记本上启动等待时间明显缩短。后续版本将继续优化冷启动阶段的资源调度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就开始 91九幺电脑版免费版下载官方流程</h2>
+          <p>回到下载列表选择你的系统版本，按四步安装指引完成部署。如果遇到问题，可以查看常见问题或通过页面下方的入口提交反馈。</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#download" class="btn btn-primary">前往下载列表</a>
+          <button class="btn btn-ghost" id="openFeedback" type="button">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91九幺电脑版</h4>
+        <p>提供 91九幺电脑版免费版下载官方指引，涵盖 Windows、macOS 与 Linux 桌面端版本说明、安装步骤与系统要求，帮助用户顺利完成电脑端部署。</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#download">下载中心</a></li>
+          <li><a href="#features">功能特性</a></li>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#specs">系统要求</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#usage">使用建议</a></li>
+          <li><a href="#news">版本资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#download">版本列表</a></li>
+          <li><a href="#guide">安装文档</a></li>
+          <li><a href="#specs">兼容说明</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91九幺电脑版 · 电脑端下载与安装指引页面</span>
+      <span>页面信息更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请描述你在 91九幺电脑版下载或安装过程中遇到的问题，例如系统版本、错误提示或安装步骤卡住的位置。</p>
+    <textarea id="fbText" placeholder="例如：Windows 11 安装后启动黑屏，已更新显卡驱动…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="fbCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="fbSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "91九幺电脑版",
+  "applicationCategory": "DesktopApplication",
+  "operatingSystem": "Windows 10, Windows 11, macOS 12+, Ubuntu 20.04+",
+  "softwareVersion": "5.3.1",
+  "description": "91九幺电脑版免费版下载官方指引，提供 Windows、macOS 与 Linux 桌面端安装包说明、系统要求与安装步骤。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1290"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "电脑版和网页版需要分别下载吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "两者相互独立。电脑端提供桌面级窗口、快捷键与本地缓存能力，网页端直接访问即可使用基础功能。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "安装时提示权限不足怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常是安装目录位于系统保护路径，可改用用户目录内的自定义子文件夹重新安装。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何确认下载的安装包是对应我的系统？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "下载列表每个条目均标注适用系统与位数，Windows 位数不可混用，macOS 按芯片类型选择，Linux 按发行版选择包格式。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动高亮导航 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    syncNav();
+  }, { passive: true });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chipGroup = document.getElementById('chipGroup');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dlGrid .dl-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var osOk = activeFilter === 'all' || card.dataset.os === activeFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = osOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    searchHint.textContent = q ? ('匹配 ' + visible + ' 个版本') : ('共 ' + visible + ' 个版本');
+  }
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.slice.call(chipGroup.querySelectorAll('.chip')).forEach(function(c){
+      c.classList.toggle('is-active', c === btn);
+    });
+    activeFilter = btn.dataset.filter;
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.getElementById('dlGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="like-num">' + numEl.textContent + '</span>';
+      if(liked) showToast('已为这个版本点赞');
+    }
+
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var link = btn.dataset.link || '';
+      var done = function(){ showToast('下载链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      } else {
+        fallbackCopy(link); done();
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    if(isOpen){
+      item.classList.remove('open');
+      q.setAttribute('aria-expanded','false');
+      panel.style.maxHeight = '0px';
+    } else {
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  var fbText = document.getElementById('fbText');
+  var openFeedback = document.getElementById('openFeedback');
+  var fbCancel = document.getElementById('fbCancel');
+  var fbSubmit = document.getElementById('fbSubmit');
+
+  openFeedback.addEventListener('click', function(){
+    modal.classList.add('show');
+    fbText.focus();
+  });
+  fbCancel.addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  fbSubmit.addEventListener('click', function(){
+    var v = fbText.value.trim();
+    if(v.length < 5){
+      showToast('请至少输入 5 个字描述问题');
+      fbText.focus();
+      return;
+    }
+    modal.classList.remove('show');
+    fbText.value = '';
+    showToast('反馈已提交，感谢你的说明');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  applyFilter();
+  syncNav();
+})();
+</script>
+</body>
+  </html>
